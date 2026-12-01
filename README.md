@@ -4,7 +4,7 @@
 
 Also known as **Kenhyuwa**.
 
-I'm a software engineer with 10 years of experience building web applications, frontend architectures, and digital products.
+I'm a Senior Frontend Engineer with 10 years of experience in software engineering, specializing in frontend architecture, user interfaces, and digital product development.
 
 My journey started as a Full Stack Engineer in 2016. In 2020, I shifted my focus toward Frontend Engineering, driven by my passion for user interfaces, user experience, and building products that feel intuitive to use.
 
@@ -14,7 +14,7 @@ I care about clean architecture, thoughtful interactions, maintainable code, and
 
 ## 👨‍💻 About Me
 
-- 💻 Independent Senior Frontend Engineer
+- 💻 Independent software engineer focused on frontend development
 - 🚀 Building independent digital products through **Kenhyuwa Labs**
 - 🎨 Focused on frontend architecture, UI engineering, and user experience
 - 🌱 Interested in open-source software and developer tools
@@ -132,10 +132,10 @@ For future development activities, projects, and open-source work, you can find 
 <p>
   <a href="https://linkedin.com/in/kenhyuwa">
     <img src="https://img.shields.io/badge/LinkedIn-Wahyudi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  </a>&nbsp;
   <a href="https://kenhyuwa.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Kenhyuwa-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+  </a>&nbsp;
   <a href="https://github.com/kenhyuwa-labs">
     <img src="https://img.shields.io/badge/GitHub-Kenhyuwa%20Labs-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
