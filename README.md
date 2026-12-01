@@ -14,14 +14,14 @@ I care about clean architecture, thoughtful interactions, maintainable code, and
 
 ## 👨‍💻 About Me
 
-- 💻 Senior Frontend Engineer
+- 💻 Independent Senior Frontend Engineer
+- 🚀 Building independent digital products through **Kenhyuwa Labs**
 - 🎨 Focused on frontend architecture, UI engineering, and user experience
-- 🚀 Building independent digital products through Kenhyuwa Labs
 - 🌱 Interested in open-source software and developer tools
 - 🔍 Passionate about detail-oriented, pixel-perfect interfaces
 - 📍 Based in Indonesia
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
 ### Core Technologies
 
@@ -48,16 +48,14 @@ I care about clean architecture, thoughtful interactions, maintainable code, and
 - HTML5 & CSS3
 - Vite
 
-### Backend & Data
+### Backend & API
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,graphql,mysql,mongodb" alt="Backend and database technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,graphql" alt="Backend technologies" />
 </p>
 
 - Node.js
 - GraphQL
-- MySQL
-- MongoDB
 
 ### Architecture, Testing & Tooling
 
@@ -65,7 +63,6 @@ I care about clean architecture, thoughtful interactions, maintainable code, and
 - Turborepo
 - Vitest
 - pnpm
-- Git & GitHub
 
 ### Real-time & Data Visualization
 
@@ -75,15 +72,30 @@ I care about clean architecture, thoughtful interactions, maintainable code, and
 - HTML5 Canvas
 - TradingView
 
-### Infrastructure
+### Database & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,nginx,digitalocean" alt="Infrastructure technologies" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,linux,nginx,digitalocean" alt="Database and infrastructure technologies" />
 </p>
 
+- MySQL
+- MongoDB
 - Linux
 - Nginx
 - DigitalOcean
+
+---
+
+## 🚀 What I'm Building
+
+Through **Kenhyuwa Labs**, I explore ideas and build independent digital products, developer tools, and reusable solutions.
+
+My interests include:
+
+- **Digital Products** — Turning ideas into useful products.
+- **Developer Tools** — Building tools that improve developer workflows.
+- **UI Engineering** — Creating reusable components and thoughtful interfaces.
+- **Experiments** — Exploring technologies and new ways to solve problems.
 
 ---
 
@@ -101,16 +113,6 @@ This is one of my earlier open-source projects from my previous GitHub account.
 
 ---
 
-## 🧪 What I Enjoy Building
-
-- **Frontend Applications** — Scalable and maintainable web applications.
-- **UI Components** — Reusable components with thoughtful interactions.
-- **Developer Tools** — Utilities that improve developer productivity.
-- **Digital Products** — Turning ideas into useful products.
-- **Open Source** — Sharing knowledge and contributing to the developer ecosystem.
-
----
-
 ## 🔄 GitHub Account Update
 
 This is my new GitHub account.
@@ -119,7 +121,7 @@ My previous account, [@kenhyuwa](https://github.com/kenhyuwa), is no longer acce
 
 I'm the same developer behind my previous projects and contributions. My historical repositories and contributions remain associated with my original account.
 
-For future development activities, projects, and open-source work, you can find me here:
+For future development activities, projects, and open-source work, you can find me here.
 
 **Same person. Same journey. New home.**
 
