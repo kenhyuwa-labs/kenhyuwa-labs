@@ -1,44 +1,79 @@
 # Hey, I'm Wahyudi 👋
 
+### Senior Frontend Engineer · Independent Product Builder
+
 Also known as **Kenhyuwa**.
 
-I'm an Independent Product Builder and Senior Frontend Engineer with 9+ years of experience building web applications, scalable frontend architectures, and digital products.
+I’m a software engineer with 10 years of experience building web applications, frontend architectures, and digital products.
 
-I enjoy turning ideas into useful products, crafting thoughtful user experiences, and building tools for the developer community.
+My journey started as a Full Stack Engineer in 2016. In 2020, I shifted my focus toward Frontend Engineering, driven by my passion for user interfaces, user experience, and building products that feel intuitive to use.
 
-## 🚀 What I'm Building
+I care about clean architecture, thoughtful interactions, maintainable code, and pixel-perfect implementation.
 
-- **Digital Products** — Building products that solve real-world problems.
-- **Developer Tools** — Creating tools and reusable solutions for developers.
-- **Open Source** — Sharing projects and contributing to the developer ecosystem.
-- **Experiments** — Exploring ideas and turning them into working products.
+---
 
-## 🛠️ Technology Stack
+## 👨‍💻 About Me
 
-### Frontend Engineering
+- 💼 Senior Frontend Engineer at **INDODAX**
+- 🎨 Focused on frontend architecture, UI engineering, and user experience
+- 🚀 Building digital products and exploring new ideas through **Kenhyuwa Labs**
+- 🌱 Interested in open-source software and developer tools
+- 🔍 Passionate about detail-oriented, pixel-perfect interfaces
+- 📍 Based in Indonesia
+
+## 🛠️ Tech Stack
+
+### Core Technologies
+
+These are the technologies I primarily work with:
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,nuxt,ts,js,laravel,php" alt="Core technologies" />
+</p>
 
 - Vue.js
 - Nuxt.js
-- Next.js
 - TypeScript
 - JavaScript
-- Tailwind CSS
-- Pinia
-
-### Backend & API
-
 - Laravel
 - PHP
+
+### Frontend & UI Engineering
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,tailwind,pinia,html,css,vite" alt="Frontend technologies" />
+</p>
+
+- Next.js
+- Tailwind CSS
+- Pinia
+- HTML5 & CSS3
+- Vite
+
+### Backend & Data
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,graphql,mysql,mongodb,postgres" alt="Backend and database technologies" />
+</p>
+
 - Node.js
 - GraphQL
+- MySQL
+- MongoDB
+- PostgreSQL
 
-### Architecture & Tooling
+### Architecture, Testing & Tooling
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vitest,pnpm,nx,github,git,docker" alt="Development tools" />
+</p>
 
 - Nx
 - Turborepo
-- Vite
 - Vitest
 - pnpm
+- Git & GitHub
+- Docker
 
 ### Real-time & Data Visualization
 
@@ -48,42 +83,72 @@ I enjoy turning ideas into useful products, crafting thoughtful user experiences
 - HTML5 Canvas
 - TradingView
 
-### Database & Infrastructure
+### Infrastructure
 
-- MySQL
-- MongoDB
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,nginx,digitalocean" alt="Infrastructure technologies" />
+</p>
+
 - Linux
 - Nginx
 - DigitalOcean
 
+---
+
 ## 🌱 Open Source
 
-I enjoy contributing to the developer ecosystem and building reusable tools for other developers.
+I enjoy building and sharing tools that help other developers solve real-world problems.
 
 ### Notable Project
 
-- **[Litepie Datepicker](https://github.com/kenhyuwa/litepie-datepicker)** — A date and date-range picker component for Vue.js and Tailwind CSS.
+**[Litepie Datepicker](https://github.com/kenhyuwa/litepie-datepicker)**
 
-## 👨‍💻 Previously @kenhyuwa
+A date and date-range picker component built for Vue.js and Tailwind CSS.
 
-This is my new GitHub account. My previous account, [@kenhyuwa](https://github.com/kenhyuwa), is no longer accessible to me.
+This is one of my earlier open-source projects from my previous GitHub account.
 
-I'm the same developer behind my previous open-source projects and contributions.
+---
 
-My previous repositories and contributions remain associated with my original account.
+## 🧪 What I Enjoy Building
 
-For future projects and development activities, you can find me here.
+- **Frontend Applications** — Scalable and maintainable web applications.
+- **UI Components** — Reusable components with thoughtful interactions.
+- **Developer Tools** — Utilities that improve developer productivity.
+- **Digital Products** — Turning ideas into useful products.
+- **Open Source** — Sharing knowledge and contributing to the developer ecosystem.
+
+---
+
+## 🔄 GitHub Account Update
+
+This is my new GitHub account.
+
+My previous account, [@kenhyuwa](https://github.com/kenhyuwa), is no longer accessible to me.
+
+I'm the same developer behind my previous projects and contributions. My historical repositories and contributions remain associated with my original account.
+
+For future development activities, projects, and open-source work, you can find me here:
 
 **Same person. Same journey. New home.**
 
-## 🤝 Connect
+---
 
-- **LinkedIn:** [linkedin.com/in/kenhyuwa](https://linkedin.com/in/kenhyuwa)
-- **Portfolio:** [kenhyuwa.vercel.app](https://kenhyuwa.vercel.app)
-- **GitHub:** [github.com/kenhyuwa-labs](https://github.com/kenhyuwa-labs)
+## 🤝 Let's Connect
+
+<p>
+  <a href="https://linkedin.com/in/kenhyuwa">
+    <img src="https://img.shields.io/badge/LinkedIn-Wahyudi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://kenhyuwa.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Kenhyuwa-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/kenhyuwa-labs">
+    <img src="https://img.shields.io/badge/GitHub-Kenhyuwa%20Labs-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  Building useful products for the digital world.
+  <i>Building thoughtful experiences. Engineering useful products.</i>
 </p>
