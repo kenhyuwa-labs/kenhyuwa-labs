@@ -4,7 +4,7 @@
 
 Also known as **Kenhyuwa**.
 
-I’m a software engineer with 10 years of experience building web applications, frontend architectures, and digital products.
+I'm a software engineer with 10 years of experience building web applications, frontend architectures, and digital products.
 
 My journey started as a Full Stack Engineer in 2016. In 2020, I shifted my focus toward Frontend Engineering, driven by my passion for user interfaces, user experience, and building products that feel intuitive to use.
 
@@ -14,9 +14,9 @@ I care about clean architecture, thoughtful interactions, maintainable code, and
 
 ## 👨‍💻 About Me
 
-- 💼 Senior Frontend Engineer at **INDODAX**
+- 💻 Senior Frontend Engineer
 - 🎨 Focused on frontend architecture, UI engineering, and user experience
-- 🚀 Building digital products and exploring new ideas through **Kenhyuwa Labs**
+- 🚀 Building independent digital products through Kenhyuwa Labs
 - 🌱 Interested in open-source software and developer tools
 - 🔍 Passionate about detail-oriented, pixel-perfect interfaces
 - 📍 Based in Indonesia
@@ -24,8 +24,6 @@ I care about clean architecture, thoughtful interactions, maintainable code, and
 ## 🛠️ Tech Stack
 
 ### Core Technologies
-
-These are the technologies I primarily work with:
 
 <p>
   <img src="https://skillicons.dev/icons?i=vue,nuxt,ts,js,laravel,php" alt="Core technologies" />
@@ -53,27 +51,21 @@ These are the technologies I primarily work with:
 ### Backend & Data
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,graphql,mysql,mongodb,postgres" alt="Backend and database technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,graphql,mysql,mongodb" alt="Backend and database technologies" />
 </p>
 
 - Node.js
 - GraphQL
 - MySQL
 - MongoDB
-- PostgreSQL
 
 ### Architecture, Testing & Tooling
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vitest,pnpm,nx,github,git,docker" alt="Development tools" />
-</p>
 
 - Nx
 - Turborepo
 - Vitest
 - pnpm
 - Git & GitHub
-- Docker
 
 ### Real-time & Data Visualization
 
